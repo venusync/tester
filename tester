@@ -1,0 +1,4771 @@
+{
+	"name": "venusync",
+	"version": "0.6.3.11",
+	"worldkey": 57,
+	"gem": 406767676767718100,
+	"sprout": 807,
+	"coin": 6.766767676767651e+21,
+	"time": 1769575331690,
+	"tutorial": {
+		"plantfood": false,
+		"almanac_open": true,
+		"almanac_intro": true,
+		"store_open": true,
+		"store_intro": true,
+		"premium_light_up": true,
+		"premium_bring_out": true,
+		"premium_unlock": true
+	},
+	"date": {
+		"date": 27,
+		"month": 0,
+		"year": 2026,
+		"plantCostumeToday": [
+			{
+				"plantID": 2,
+				"costume": 3
+			},
+			{
+				"plantID": 7,
+				"costume": 6
+			},
+			{
+				"plantID": 2,
+				"costume": 7
+			},
+			{
+				"plantID": 2,
+				"costume": 8
+			},
+			{
+				"plantID": 14,
+				"costume": 12
+			},
+			{
+				"plantID": 0,
+				"costume": 6
+			},
+			{
+				"plantID": 0,
+				"costume": 5
+			},
+			{
+				"plantID": 25,
+				"costume": 6
+			}
+		]
+	},
+	"zombieProps": {
+		"mummy": {
+			"progress": 2
+		},
+		"ra": {
+			"progress": 2
+		},
+		"mummy_armor1": {
+			"progress": 2
+		},
+		"mummy_flag": {
+			"progress": 2
+		},
+		"mummy_armor2": {
+			"progress": 2
+		},
+		"camel_segment": {
+			"progress": 2
+		},
+		"camel_segment_touch": {
+			"progress": 2
+		},
+		"egypt_gargantuar": {
+			"progress": 2
+		},
+		"egypt_imp": {
+			"progress": 2
+		},
+		"tutorial": {
+			"progress": 2
+		},
+		"tutorial_armor1": {
+			"progress": 2
+		},
+		"tutorial_armor2": {
+			"progress": 2
+		},
+		"tutorial_armor4": {
+			"progress": 2
+		},
+		"tutorial_flag": {
+			"progress": 2
+		},
+		"tutorial_flag_veteran": {
+			"progress": 0
+		},
+		"duckytube": {
+			"progress": 0
+		},
+		"tutorial_imp": {
+			"progress": 2
+		},
+		"tutorial_gargantuar": {
+			"progress": 2
+		},
+		"vase_gargantuar": {
+			"progress": 0
+		},
+		"mummy_armor4": {
+			"progress": 2
+		},
+		"mummy_flag_veteran": {
+			"progress": 2
+		},
+		"camel_onehump": {
+			"progress": 0
+		},
+		"explorer": {
+			"progress": 2
+		},
+		"explorer_veteran": {
+			"progress": 2
+		},
+		"tomb_raiser": {
+			"progress": 2
+		},
+		"pharaoh": {
+			"progress": 2
+		},
+		"zombossmech_egypt": {
+			"progress": 2
+		},
+		"pirate": {
+			"progress": 0
+		},
+		"pirate_armor1": {
+			"progress": 0
+		},
+		"pirate_armor2": {
+			"progress": 0
+		},
+		"pirate_armor4": {
+			"progress": 0
+		},
+		"pirate_flag": {
+			"progress": 0
+		},
+		"pirate_flag_veteran": {
+			"progress": 0
+		},
+		"swashbuckler": {
+			"progress": 0
+		},
+		"seagull": {
+			"progress": 0
+		},
+		"pelican": {
+			"progress": 0
+		},
+		"barrelroller": {
+			"progress": 2
+		},
+		"pirate_imp": {
+			"progress": 2
+		},
+		"cannon": {
+			"progress": 2
+		},
+		"pirate_captain": {
+			"progress": 0
+		},
+		"pirate_captain_parrot": {
+			"progress": 0
+		},
+		"pirate_gargantuar": {
+			"progress": 0
+		},
+		"zombossmech_pirate": {
+			"progress": 0
+		},
+		"cowboy": {
+			"progress": 0
+		},
+		"cowboy_armor1": {
+			"progress": 0
+		},
+		"cowboy_armor2": {
+			"progress": 0
+		},
+		"cowboy_armor4": {
+			"progress": 0
+		},
+		"cowboy_flag": {
+			"progress": 0
+		},
+		"cowboy_flag_veteran": {
+			"progress": 0
+		},
+		"prospector": {
+			"progress": 0
+		},
+		"piano": {
+			"progress": 0
+		},
+		"poncho": {
+			"progress": 0
+		},
+		"chicken_farmer": {
+			"progress": 2
+		},
+		"chicken": {
+			"progress": 2
+		},
+		"west_bull": {
+			"progress": 0
+		},
+		"west_bull_veteran": {
+			"progress": 0
+		},
+		"west_bullrider": {
+			"progress": 0
+		},
+		"cowboy_gargantuar": {
+			"progress": 0
+		},
+		"zombossmech_cowboy": {
+			"progress": 0
+		},
+		"future": {
+			"progress": 0
+		},
+		"future_armor1": {
+			"progress": 0
+		},
+		"future_armor2": {
+			"progress": 0
+		},
+		"future_armor4": {
+			"progress": 0
+		},
+		"future_flag": {
+			"progress": 0
+		},
+		"future_flag_veteran": {
+			"progress": 0
+		},
+		"future_jetpack": {
+			"progress": 0
+		},
+		"future_jetpack_veteran": {
+			"progress": 0
+		},
+		"future_jetpack_disco": {
+			"progress": 0
+		},
+		"future_protector": {
+			"progress": 2
+		},
+		"future_imp": {
+			"progress": 2
+		},
+		"mech_cone": {
+			"progress": 0
+		},
+		"disco_mech": {
+			"progress": 2
+		},
+		"football_mech": {
+			"progress": 0
+		},
+		"future_gargantuar": {
+			"progress": 0
+		},
+		"zombossmech_future": {
+			"progress": 0
+		},
+		"dark": {
+			"progress": 2
+		},
+		"dark_armor1": {
+			"progress": 2
+		},
+		"dark_armor2": {
+			"progress": 2
+		},
+		"dark_armor3": {
+			"progress": 2
+		},
+		"dark_armor4": {
+			"progress": 0
+		},
+		"dark_flag": {
+			"progress": 2
+		},
+		"dark_flag_veteran": {
+			"progress": 0
+		},
+		"dark_imp": {
+			"progress": 2
+		},
+		"dark_juggler": {
+			"progress": 0
+		},
+		"dark_gargantuar": {
+			"progress": 0
+		},
+		"dark_wizard": {
+			"progress": 0
+		},
+		"dark_wizard_veteran": {
+			"progress": 0
+		},
+		"dark_king": {
+			"progress": 2
+		},
+		"dark_king_veteran": {
+			"progress": 2
+		},
+		"dark_imp_dragon": {
+			"progress": 0
+		},
+		"zombossmech_dark": {
+			"progress": 0
+		},
+		"beach": {
+			"progress": 0
+		},
+		"beach_armor1": {
+			"progress": 2
+		},
+		"beach_armor2": {
+			"progress": 2
+		},
+		"beach_armor4": {
+			"progress": 0
+		},
+		"beach_flag": {
+			"progress": 2
+		},
+		"beach_flag_veteran": {
+			"progress": 0
+		},
+		"beach_fem": {
+			"progress": 0
+		},
+		"beach_fem_armor1": {
+			"progress": 2
+		},
+		"beach_fem_armor2": {
+			"progress": 2
+		},
+		"beach_fem_armor4": {
+			"progress": 0
+		},
+		"beach_snorkel": {
+			"progress": 0
+		},
+		"beach_imp": {
+			"progress": 2
+		},
+		"beach_surfer": {
+			"progress": 2
+		},
+		"beach_surfer_veteran": {
+			"progress": 0
+		},
+		"beach_gargantuar": {
+			"progress": 2
+		},
+		"beach_octopus": {
+			"progress": 0
+		},
+		"beach_fisherman": {
+			"progress": 0
+		},
+		"zombossmech_beach": {
+			"progress": 0
+		},
+		"iceage": {
+			"progress": 2
+		},
+		"iceage_armor1": {
+			"progress": 2
+		},
+		"iceage_armor2": {
+			"progress": 2
+		},
+		"iceage_armor3": {
+			"progress": 0
+		},
+		"iceage_armor4": {
+			"progress": 0
+		},
+		"iceage_flag": {
+			"progress": 2
+		},
+		"iceage_flag_veteran": {
+			"progress": 0
+		},
+		"iceage_hunter": {
+			"progress": 2
+		},
+		"iceage_hunter_veteran": {
+			"progress": 0
+		},
+		"iceage_imp": {
+			"progress": 2
+		},
+		"iceage_dodo": {
+			"progress": 0
+		},
+		"iceage_troglobite": {
+			"progress": 2
+		},
+		"iceage_troglobite_veteran": {
+			"progress": 0
+		},
+		"iceage_weaselhoarder": {
+			"progress": 0
+		},
+		"iceage_weasel": {
+			"progress": 0
+		},
+		"iceage_gargantuar": {
+			"progress": 0
+		},
+		"zombossmech_iceage": {
+			"progress": 0
+		},
+		"lostcity": {
+			"progress": 0
+		},
+		"lostcity_armor1": {
+			"progress": 2
+		},
+		"lostcity_armor2": {
+			"progress": 2
+		},
+		"lostcity_armor4": {
+			"progress": 0
+		},
+		"lostcity_flag": {
+			"progress": 2
+		},
+		"lostcity_flag_veteran": {
+			"progress": 0
+		},
+		"lostcity_imp": {
+			"progress": 2
+		},
+		"lostcity_lostpilot": {
+			"progress": 0
+		},
+		"lostcity_lostpilot_veteran": {
+			"progress": 0
+		},
+		"lostcity_excavator": {
+			"progress": 0
+		},
+		"lostcity_jane": {
+			"progress": 2
+		},
+		"lostcity_bug": {
+			"progress": 0
+		},
+		"lostcity_gargantuar": {
+			"progress": 2
+		},
+		"lostcity_impporter": {
+			"progress": 0
+		},
+		"lostcity_relichunter": {
+			"progress": 2
+		},
+		"lostcity_crystalskull": {
+			"progress": 2
+		},
+		"zombossmech_lostcity": {
+			"progress": 0
+		},
+		"kongfu": {
+			"progress": 2
+		},
+		"kongfu_armor1": {
+			"progress": 2
+		},
+		"kongfu_armor2": {
+			"progress": 2
+		},
+		"kongfu_flag": {
+			"progress": 2
+		},
+		"kongfu_flag_veteran": {
+			"progress": 0
+		},
+		"kongfu_torch": {
+			"progress": 2
+		},
+		"kongfu_hammer": {
+			"progress": 2
+		},
+		"kongfu_bomb": {
+			"progress": 0
+		},
+		"kongfu_gong": {
+			"progress": 0
+		},
+		"kongfu_drink": {
+			"progress": 0
+		},
+		"kongfu_chi": {
+			"progress": 0
+		},
+		"kongfu_rocket_imp": {
+			"progress": 2
+		},
+		"monk": {
+			"progress": 0
+		},
+		"monk_armor1": {
+			"progress": 0
+		},
+		"monk_armor2": {
+			"progress": 0
+		},
+		"monk_flag": {
+			"progress": 0
+		},
+		"monk_flag_veteran": {
+			"progress": 0
+		},
+		"monk_blade": {
+			"progress": 0
+		},
+		"monk_torch": {
+			"progress": 0
+		},
+		"monk_nunchaku": {
+			"progress": 0
+		},
+		"monk_drink": {
+			"progress": 0
+		},
+		"monk_imp": {
+			"progress": 0
+		},
+		"abbot": {
+			"progress": 0
+		},
+		"abbot_armor1": {
+			"progress": 0
+		},
+		"abbot_armor2": {
+			"progress": 0
+		},
+		"abbot_flag": {
+			"progress": 0
+		},
+		"abbot_flag_veteran": {
+			"progress": 0
+		},
+		"abbot_torch": {
+			"progress": 0
+		},
+		"abbot_fan": {
+			"progress": 0
+		},
+		"abbot_chi": {
+			"progress": 0
+		},
+		"abbot_3section_staff": {
+			"progress": 0
+		},
+		"abbot_imp": {
+			"progress": 0
+		},
+		"kongfu_bronze_strong": {
+			"progress": 0
+		},
+		"kongfu_bronze_hook": {
+			"progress": 0
+		},
+		"kongfu_bronze_chi": {
+			"progress": 0
+		},
+		"kongfu_boss_explode": {
+			"progress": 0
+		},
+		"kongfu_boss_blade": {
+			"progress": 0
+		},
+		"sky": {
+			"progress": 0
+		},
+		"sky_armor1": {
+			"progress": 0
+		},
+		"sky_armor2": {
+			"progress": 0
+		},
+		"sky_flag": {
+			"progress": 0
+		},
+		"eighties": {
+			"progress": 0
+		},
+		"eighties_armor1": {
+			"progress": 0
+		},
+		"eighties_armor2": {
+			"progress": 0
+		},
+		"eighties_armor4": {
+			"progress": 0
+		},
+		"eighties_flag": {
+			"progress": 0
+		},
+		"eighties_flag_veteran": {
+			"progress": 0
+		},
+		"eighties_punk": {
+			"progress": 0
+		},
+		"eighties_glitter": {
+			"progress": 0
+		},
+		"eighties_mc": {
+			"progress": 0
+		},
+		"eighties_imp": {
+			"progress": 0
+		},
+		"eighties_gargantuar": {
+			"progress": 0
+		},
+		"eighties_breakdancer": {
+			"progress": 0
+		},
+		"eighties_arcade": {
+			"progress": 0
+		},
+		"eighties_8bit": {
+			"progress": 0
+		},
+		"eighties_boombox": {
+			"progress": 0
+		},
+		"zombossmech_eighties": {
+			"progress": 0
+		},
+		"dino": {
+			"progress": 0
+		},
+		"dino_armor1": {
+			"progress": 0
+		},
+		"dino_armor2": {
+			"progress": 0
+		},
+		"dino_armor3": {
+			"progress": 0
+		},
+		"dino_armor4": {
+			"progress": 0
+		},
+		"dino_flag": {
+			"progress": 0
+		},
+		"dino_flag_veteran": {
+			"progress": 0
+		},
+		"dino_bully": {
+			"progress": 0
+		},
+		"dino_bully_veteran": {
+			"progress": 0
+		},
+		"dino_imp": {
+			"progress": 0
+		},
+		"dino_gargantuar": {
+			"progress": 0
+		},
+		"zombossmech_dino": {
+			"progress": 0
+		},
+		"modern_newspaper": {
+			"progress": 0
+		},
+		"newspaper_veteran": {
+			"progress": 0
+		},
+		"modern_balloon": {
+			"progress": 2
+		},
+		"modern_allstar": {
+			"progress": 0
+		},
+		"modern_superfanimp": {
+			"progress": 0
+		},
+		"zomboni": {
+			"progress": 2
+		},
+		"bobsled_team": {
+			"progress": 2
+		},
+		"bobsled": {
+			"progress": 2
+		},
+		"catapult": {
+			"progress": 0
+		},
+		"pharaoh_inner": {
+			"progress": 2
+		},
+		"foodfight": {
+			"progress": 2
+		},
+		"foodfight_armor2": {
+			"progress": 2
+		},
+		"foodfight_armor1": {
+			"progress": 2
+		},
+		"future_protector_shield": {
+			"progress": 2
+		},
+		"foodfight_flag": {
+			"progress": 2
+		},
+		"pirate_barrel": {
+			"progress": 2
+		},
+		"summer_imp": {
+			"progress": 2
+		},
+		"summer_armor1": {
+			"progress": 2
+		},
+		"summer_armor2": {
+			"progress": 2
+		},
+		"summer_flag": {
+			"progress": 2
+		},
+		"chicken_pumpkin": {
+			"progress": 2
+		}
+	},
+	"plantProps": {
+		"peashooter": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": 6,
+			"costumes": [
+				2,
+				0,
+				9,
+				3,
+				8,
+				5,
+				6
+			],
+			"boost": 0
+		},
+		"sunflower": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": 4,
+			"costumes": [
+				5,
+				6,
+				1,
+				4
+			],
+			"boost": 0
+		},
+		"wallnut": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": 8,
+			"costumes": [
+				6,
+				4,
+				7,
+				3,
+				8
+			],
+			"boost": 0
+		},
+		"potatomine": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": 2,
+			"costumes": [
+				2
+			],
+			"boost": 0
+		},
+		"cabbagepult": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 0,
+			"costumes": [
+				0
+			],
+			"boost": 0
+		},
+		"bloomerang": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"pvine": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"iceweed": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": 0,
+			"costumes": [
+				0
+			],
+			"boost": 0
+		},
+		"gravebuster": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 0,
+			"costumes": [
+				0
+			],
+			"boost": 0
+		},
+		"bonkchoy": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 6,
+			"costumes": [
+				9,
+				6
+			],
+			"boost": 0
+		},
+		"repeater": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 1,
+			"costumes": [
+				4,
+				7,
+				8,
+				1
+			],
+			"boost": 0
+		},
+		"twinsunflower": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 6,
+			"costumes": [
+				5,
+				6
+			],
+			"boost": 0
+		},
+		"snowdrop": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"jalapeno": {
+			"progress": 1,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"imitater": {
+			"progress": 1,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"starfruit": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"pinkstarfruit": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"hypnoshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"peanut": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"homingthistle": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"chomper": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"hurrikale": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"lavaguava": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"toadstool": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerlily": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"bamboozle": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"firepeashooter": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"cactus": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"electricblueberry": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"jackolantern": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"grapeshot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"escaperoot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"explodeonut": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"applemortar": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"coldsnapdragon": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"missiletoe": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"electricpeashooter": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"zoybeanpod": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"shrinkingviolet": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"pumpkin": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"gloomvine": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"shinevine": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"pyrevine": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"cranjelly": {
+			"progress": 1,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"squash": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"dandelion": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 1,
+			"costumes": [
+				1
+			],
+			"boost": 0
+		},
+		"kernelpult": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"snapdragon": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"spikeweed": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"coconutcannon": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"cherry_bomb": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"springbean": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"spikerock": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"threepeater": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"buttercup": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"splitpea": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"chilibean": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"lightningreed": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"tallnut": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"peapod": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"melonpult": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"wintermelon": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"sapfling": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"electriccurrant": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"marigold": {
+			"progress": 1,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"laser_bean": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"blover": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"citron": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"empea": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"shootingstarfruit": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"holonut": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"magnifyinggrass": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerplant_epsilon": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerplant_alpha": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerplant_beta": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerplant_gamma": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"powerplant_delta": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"solartomato": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"sunshroom": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"puffshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"fumeshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"sunbean": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"magnetshroom": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"scaredyshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"plantern": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"vamporcini": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"glaciershroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"doomshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"lilypad": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"tanglekelp": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"bowlingbulb": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"guacodile": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"banana": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"seashroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"ghostpepper": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"parsnip": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"icebloom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"hotpotato": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"pepperpult": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"chardguard": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"stunion": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"xshot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"sweetpotato": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"hotdate": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"gatling": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"megagatling": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"torchwood": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"floawerPot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"redstinger": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"akee": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"endurian": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"stallia": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"goldleaf": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"skyshooter": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"moonbean": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"strawburst": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"firegourd": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"snowpea": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": 0,
+			"costumes": [
+				0
+			],
+			"boost": 0
+		},
+		"bambooshoot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"turnip": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"peach": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"lychee": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"solarsage": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"cantaloupe": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"atombomb_seedling": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"phatbeet": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"celerystalker": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"thymewarp": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"garlic": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"sporeshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"intensivecarrot": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"bloominghearts": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"primalpeashooter": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"primalwallnut": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"perfumeshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"primalsunflower": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"primalpotatomine": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"meteorflower": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"moonflower": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"nightshade": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"shadowshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"dusklobber": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"grimrose": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"goldbloom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"gloomshroom": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"umbrellaleaf": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"dragonbruit": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"iceburg": {
+			"progress": 2,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"marigold_blue": {
+			"progress": 0,
+			"tutorialLevel": 1,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		},
+		"marigold_orange": {
+			"progress": 0,
+			"tutorialLevel": 0,
+			"costume": -1,
+			"costumes": [],
+			"boost": 0
+		}
+	},
+	"upgradeProps": {
+		"0": {
+			"progress": 2,
+			"enabled": true
+		},
+		"1": {
+			"progress": 1,
+			"enabled": true
+		},
+		"2": {
+			"progress": 2,
+			"enabled": true
+		},
+		"3": {
+			"progress": 1,
+			"enabled": true
+		},
+		"4": {
+			"progress": 0,
+			"enabled": true
+		},
+		"5": {
+			"progress": 0,
+			"enabled": true
+		},
+		"6": {
+			"progress": 0,
+			"enabled": true
+		},
+		"7": {
+			"progress": 0,
+			"enabled": true
+		},
+		"8": {
+			"progress": 1,
+			"enabled": true
+		},
+		"9": {
+			"progress": 0,
+			"enabled": true
+		},
+		"10": {
+			"progress": 1,
+			"enabled": true
+		},
+		"11": {
+			"progress": 0,
+			"enabled": true
+		},
+		"12": {
+			"progress": 1,
+			"enabled": true
+		}
+	},
+	"trophyProps": {
+		"0": {
+			"progress": 0
+		},
+		"1": {
+			"progress": 1
+		},
+		"12": {
+			"progress": 0
+		},
+		"14": {
+			"progress": 0
+		}
+	},
+	"worldProgress": [],
+	"levelProps": {
+		"egypt1": {
+			"progress": 4
+		},
+		"egypt2": {
+			"progress": 4
+		},
+		"egypt3": {
+			"progress": 4
+		},
+		"egypt4": {
+			"progress": 4
+		},
+		"egypt5": {
+			"progress": 4
+		},
+		"egypt6": {
+			"progress": 4
+		},
+		"egypt7": {
+			"progress": 4
+		},
+		"egypt8": {
+			"progress": 4
+		},
+		"egypt9": {
+			"progress": 4
+		},
+		"egypt10": {
+			"progress": 4
+		},
+		"egypt11": {
+			"progress": 4
+		},
+		"egypt12": {
+			"progress": 4
+		},
+		"egypt13": {
+			"progress": 4
+		},
+		"egypt14": {
+			"progress": 4
+		},
+		"egypt15": {
+			"progress": 4
+		},
+		"egypt16": {
+			"progress": 4
+		},
+		"egypt17": {
+			"progress": 4
+		},
+		"egypt18": {
+			"progress": 4
+		},
+		"egypt19": {
+			"progress": 4
+		},
+		"egypt20": {
+			"progress": 4
+		},
+		"egypt20_1": {
+			"progress": 1
+		},
+		"egypt21": {
+			"progress": 4
+		},
+		"egypt21_1": {
+			"progress": 1
+		},
+		"egypt22": {
+			"progress": 4
+		},
+		"egypt22_1": {
+			"progress": 1
+		},
+		"egypt23": {
+			"progress": 4
+		},
+		"egypt24": {
+			"progress": 4
+		},
+		"egypt24_1": {
+			"progress": 1
+		},
+		"egypt25": {
+			"progress": 4
+		},
+		"egypt26": {
+			"progress": 4
+		},
+		"egypt27": {
+			"progress": 4
+		},
+		"egypt28": {
+			"progress": 4
+		},
+		"egypt29": {
+			"progress": 4
+		},
+		"egypt30": {
+			"progress": 1
+		},
+		"egypt31": {
+			"progress": 0
+		},
+		"egypt32": {
+			"progress": 0
+		},
+		"egypt33": {
+			"progress": 0
+		},
+		"egypt34": {
+			"progress": 0
+		},
+		"egypt35": {
+			"progress": 0
+		},
+		"appease1_0": {
+			"progress": 4
+		},
+		"squash0": {
+			"progress": 4
+		},
+		"egypt_dangerroom": {
+			"progress": 4
+		},
+		"egypt_dangerroom_minigame": {
+			"progress": 4
+		},
+		"egypt_dangerroom2": {
+			"progress": 0
+		},
+		"future20": {
+			"progress": 0
+		},
+		"future28": {
+			"progress": 0
+		},
+		"dark8": {
+			"progress": 0
+		},
+		"dark18": {
+			"progress": 0
+		},
+		"beach31": {
+			"progress": 0
+		},
+		"beach14": {
+			"progress": 0
+		},
+		"iceage14": {
+			"progress": 0
+		},
+		"lostcity14": {
+			"progress": 0
+		},
+		"lostcity31": {
+			"progress": 0
+		},
+		"kongfu22": {
+			"progress": 0
+		},
+		"kongfu38": {
+			"progress": 0
+		},
+		"iceage29": {
+			"progress": 0
+		},
+		"eighties14": {
+			"progress": 0
+		},
+		"eighties31": {
+			"progress": 0
+		},
+		"iceage34": {
+			"progress": 0
+		},
+		"dino3": {
+			"progress": 0
+		},
+		"modern31": {
+			"progress": 0
+		},
+		"dino39": {
+			"progress": 0
+		},
+		"future31": {
+			"progress": 0
+		},
+		"dino19": {
+			"progress": 0
+		},
+		"beach35": {
+			"progress": 0
+		},
+		"cowboy28": {
+			"progress": 0
+		},
+		"lostcity37": {
+			"progress": 0
+		},
+		"modern14": {
+			"progress": 0
+		},
+		"modern1": {
+			"progress": 1
+		},
+		"modern2": {
+			"progress": 0
+		},
+		"modern3": {
+			"progress": 0
+		},
+		"modern4": {
+			"progress": 0
+		},
+		"modern5": {
+			"progress": 0
+		},
+		"modern6": {
+			"progress": 0
+		},
+		"modern7": {
+			"progress": 0
+		},
+		"modern8": {
+			"progress": 0
+		},
+		"modern9": {
+			"progress": 0
+		},
+		"modern10": {
+			"progress": 0
+		},
+		"modern11": {
+			"progress": 0
+		},
+		"modern12": {
+			"progress": 0
+		},
+		"modern13": {
+			"progress": 0
+		},
+		"modern15": {
+			"progress": 0
+		},
+		"modern16": {
+			"progress": 0
+		},
+		"modern17": {
+			"progress": 0
+		},
+		"modern18": {
+			"progress": 0
+		},
+		"modern19": {
+			"progress": 0
+		},
+		"modern20": {
+			"progress": 0
+		},
+		"modern21": {
+			"progress": 0
+		},
+		"modern22": {
+			"progress": 0
+		},
+		"modern23": {
+			"progress": 0
+		},
+		"modern24": {
+			"progress": 0
+		},
+		"modern25": {
+			"progress": 0
+		},
+		"modern26": {
+			"progress": 0
+		},
+		"modern27": {
+			"progress": 0
+		},
+		"modern28": {
+			"progress": 0
+		},
+		"modern29": {
+			"progress": 0
+		},
+		"modern30": {
+			"progress": 0
+		},
+		"modern_zomboss_01_egypt": {
+			"progress": 0
+		},
+		"modern_zomboss_02_pirate": {
+			"progress": 0
+		},
+		"modern_zomboss_03_cowboy": {
+			"progress": 0
+		},
+		"modern_zomboss_04_future": {
+			"progress": 0
+		},
+		"modern_zomboss_05_dark": {
+			"progress": 0
+		},
+		"modern_zomboss_06_beach": {
+			"progress": 0
+		},
+		"modern_zomboss_07_iceage": {
+			"progress": 0
+		},
+		"modern_zomboss_08_lostcity": {
+			"progress": 0
+		},
+		"modern_zomboss_09_eighties": {
+			"progress": 0
+		},
+		"modern_zomboss_10_dino": {
+			"progress": 0
+		},
+		"modern35": {
+			"progress": 0
+		},
+		"modern36": {
+			"progress": 0
+		},
+		"modern37": {
+			"progress": 0
+		},
+		"modern38": {
+			"progress": 0
+		},
+		"modern39": {
+			"progress": 0
+		},
+		"modern40": {
+			"progress": 0
+		},
+		"modern41": {
+			"progress": 0
+		},
+		"modern42": {
+			"progress": 0
+		},
+		"modern43": {
+			"progress": 0
+		},
+		"modern44": {
+			"progress": 0
+		},
+		"umbrellaleaf0": {
+			"progress": 0
+		},
+		"gloomshroom0": {
+			"progress": 0
+		},
+		"goldbloom0": {
+			"progress": 0
+		},
+		"modern_dangerroom": {
+			"progress": 0
+		},
+		"modern_dangerroom2": {
+			"progress": 0
+		},
+		"squash1": {
+			"progress": 4
+		},
+		"appease1_1": {
+			"progress": 4
+		},
+		"appease1_2": {
+			"progress": 4
+		},
+		"appease1_3": {
+			"progress": 4
+		},
+		"appease1_4": {
+			"progress": 4
+		},
+		"appease1_5": {
+			"progress": 4
+		},
+		"appease1_6": {
+			"progress": 4
+		},
+		"iceshroom1": {
+			"progress": 0
+		},
+		"iceshroom2": {
+			"progress": 0
+		},
+		"iceshroom3": {
+			"progress": 0
+		},
+		"iceshroom4": {
+			"progress": 0
+		},
+		"iceshroom5": {
+			"progress": 0
+		},
+		"buttercup1": {
+			"progress": 0
+		},
+		"buttercup2": {
+			"progress": 0
+		},
+		"buttercup3": {
+			"progress": 0
+		},
+		"buttercup4": {
+			"progress": 0
+		},
+		"buttercup5": {
+			"progress": 0
+		},
+		"plantern1": {
+			"progress": 0
+		},
+		"plantern2": {
+			"progress": 0
+		},
+		"plantern3": {
+			"progress": 0
+		},
+		"plantern4": {
+			"progress": 0
+		},
+		"plantern5": {
+			"progress": 0
+		},
+		"appease2_1": {
+			"progress": 0
+		},
+		"appease2_2": {
+			"progress": 0
+		},
+		"appease2_3": {
+			"progress": 0
+		},
+		"appease2_4": {
+			"progress": 0
+		},
+		"appease2_5": {
+			"progress": 0
+		},
+		"appease2_6": {
+			"progress": 0
+		},
+		"sapfling1": {
+			"progress": 0
+		},
+		"sapfling2": {
+			"progress": 0
+		},
+		"sapfling3": {
+			"progress": 0
+		},
+		"sapfling4": {
+			"progress": 0
+		},
+		"sapfling5": {
+			"progress": 0
+		},
+		"sapfling6": {
+			"progress": 0
+		},
+		"sapfling7": {
+			"progress": 0
+		},
+		"solartomato1": {
+			"progress": 0
+		},
+		"solartomato2": {
+			"progress": 0
+		},
+		"solartomato3": {
+			"progress": 0
+		},
+		"solartomato4": {
+			"progress": 0
+		},
+		"solartomato5": {
+			"progress": 0
+		},
+		"ghostpepper1": {
+			"progress": 0
+		},
+		"ghostpepper2": {
+			"progress": 0
+		},
+		"ghostpepper3": {
+			"progress": 0
+		},
+		"sweetpotato1": {
+			"progress": 0
+		},
+		"sweetpotato2": {
+			"progress": 0
+		},
+		"sweetpotato3": {
+			"progress": 0
+		},
+		"sweetpotato4": {
+			"progress": 0
+		},
+		"sweetpotato5": {
+			"progress": 0
+		},
+		"strawburst1": {
+			"progress": 0
+		},
+		"strawburst2": {
+			"progress": 0
+		},
+		"strawburst3": {
+			"progress": 0
+		},
+		"strawburst4": {
+			"progress": 0
+		},
+		"strawburst5": {
+			"progress": 0
+		},
+		"strawburst6": {
+			"progress": 0
+		},
+		"strawburst7": {
+			"progress": 0
+		},
+		"electriccurrant1": {
+			"progress": 0
+		},
+		"electriccurrant2": {
+			"progress": 0
+		},
+		"electriccurrant3": {
+			"progress": 0
+		},
+		"electriccurrant4": {
+			"progress": 0
+		},
+		"electriccurrant5": {
+			"progress": 0
+		},
+		"doomshroom1": {
+			"progress": 0
+		},
+		"doomshroom2": {
+			"progress": 0
+		},
+		"doomshroom3": {
+			"progress": 0
+		},
+		"doomshroom4": {
+			"progress": 0
+		},
+		"doomshroom5": {
+			"progress": 0
+		},
+		"vamporcini1": {
+			"progress": 0
+		},
+		"vamporcini2": {
+			"progress": 0
+		},
+		"vamporcini3": {
+			"progress": 0
+		},
+		"parsnip1": {
+			"progress": 0
+		},
+		"parsnip2": {
+			"progress": 0
+		},
+		"parsnip3": {
+			"progress": 0
+		},
+		"parsnip4": {
+			"progress": 0
+		},
+		"parsnip5": {
+			"progress": 0
+		},
+		"umbrellaleaf1": {
+			"progress": 0
+		},
+		"umbrellaleaf2": {
+			"progress": 0
+		},
+		"umbrellaleaf3": {
+			"progress": 0
+		},
+		"umbrellaleaf4": {
+			"progress": 0
+		},
+		"umbrellaleaf5": {
+			"progress": 0
+		},
+		"umbrellaleaf6": {
+			"progress": 0
+		},
+		"umbrellaleaf7": {
+			"progress": 0
+		},
+		"umbrellaleaf8": {
+			"progress": 0
+		},
+		"umbrellaleaf9": {
+			"progress": 0
+		},
+		"umbrellaleaf10": {
+			"progress": 0
+		},
+		"umbrellaleaf11": {
+			"progress": 0
+		},
+		"gloomshroom1": {
+			"progress": 0
+		},
+		"gloomshroom2": {
+			"progress": 0
+		},
+		"gloomshroom3": {
+			"progress": 0
+		},
+		"gloomshroom4": {
+			"progress": 0
+		},
+		"gloomshroom5": {
+			"progress": 0
+		},
+		"gloomshroom6": {
+			"progress": 0
+		},
+		"gloomshroom7": {
+			"progress": 0
+		},
+		"squash2": {
+			"progress": 4
+		},
+		"squash3": {
+			"progress": 4
+		},
+		"goldbloom1": {
+			"progress": 0
+		},
+		"goldbloom2": {
+			"progress": 0
+		},
+		"goldbloom3": {
+			"progress": 0
+		},
+		"bloominghearts1": {
+			"progress": 0
+		},
+		"bloominghearts2": {
+			"progress": 0
+		},
+		"bloominghearts3": {
+			"progress": 0
+		},
+		"bloominghearts4": {
+			"progress": 0
+		},
+		"bloominghearts5": {
+			"progress": 0
+		},
+		"hotdate1": {
+			"progress": 0
+		},
+		"hotdate2": {
+			"progress": 0
+		},
+		"hotdate3": {
+			"progress": 0
+		},
+		"meteorflower1": {
+			"progress": 0
+		},
+		"meteorflower2": {
+			"progress": 0
+		},
+		"meteorflower3": {
+			"progress": 0
+		},
+		"icebloom1": {
+			"progress": 0
+		},
+		"icebloom2": {
+			"progress": 0
+		},
+		"icebloom3": {
+			"progress": 0
+		},
+		"icebloom4": {
+			"progress": 0
+		},
+		"icebloom5": {
+			"progress": 0
+		},
+		"atombomb1": {
+			"progress": 0
+		},
+		"atombomb2": {
+			"progress": 0
+		},
+		"atombomb3": {
+			"progress": 0
+		},
+		"atombomb4": {
+			"progress": 0
+		},
+		"atombomb5": {
+			"progress": 0
+		},
+		"future1": {
+			"progress": 1
+		},
+		"future2": {
+			"progress": 0
+		},
+		"future3": {
+			"progress": 0
+		},
+		"future4": {
+			"progress": 0
+		},
+		"future5": {
+			"progress": 0
+		},
+		"future6": {
+			"progress": 0
+		},
+		"future7": {
+			"progress": 0
+		},
+		"future8": {
+			"progress": 0
+		},
+		"future9": {
+			"progress": 0
+		},
+		"future10": {
+			"progress": 0
+		},
+		"future10_1": {
+			"progress": 0
+		},
+		"future10_2": {
+			"progress": 0
+		},
+		"future10_3": {
+			"progress": 0
+		},
+		"future10_4": {
+			"progress": 0
+		},
+		"future11": {
+			"progress": 0
+		},
+		"future12": {
+			"progress": 0
+		},
+		"future13": {
+			"progress": 0
+		},
+		"future14": {
+			"progress": 0
+		},
+		"future15": {
+			"progress": 0
+		},
+		"future16": {
+			"progress": 0
+		},
+		"future17": {
+			"progress": 0
+		},
+		"future18": {
+			"progress": 0
+		},
+		"future19": {
+			"progress": 0
+		},
+		"future21": {
+			"progress": 0
+		},
+		"future22": {
+			"progress": 0
+		},
+		"future23": {
+			"progress": 0
+		},
+		"future24": {
+			"progress": 0
+		},
+		"future25": {
+			"progress": 0
+		},
+		"future26": {
+			"progress": 0
+		},
+		"future27": {
+			"progress": 0
+		},
+		"future29": {
+			"progress": 0
+		},
+		"future30": {
+			"progress": 0
+		},
+		"future32": {
+			"progress": 0
+		},
+		"future33": {
+			"progress": 0
+		},
+		"future34": {
+			"progress": 0
+		},
+		"future35": {
+			"progress": 0
+		},
+		"solartomato0": {
+			"progress": 0
+		},
+		"future_dangerroom": {
+			"progress": 0
+		},
+		"future_dangerroom2": {
+			"progress": 0
+		},
+		"future_dangerroom_sunbomb": {
+			"progress": 0
+		},
+		"cowboy1": {
+			"progress": 1
+		},
+		"cowboy2": {
+			"progress": 0
+		},
+		"cowboy3": {
+			"progress": 0
+		},
+		"cowboy4": {
+			"progress": 0
+		},
+		"cowboy5": {
+			"progress": 0
+		},
+		"cowboy6": {
+			"progress": 0
+		},
+		"cowboy7": {
+			"progress": 0
+		},
+		"cowboy8": {
+			"progress": 0
+		},
+		"cowboy9": {
+			"progress": 0
+		},
+		"cowboy10": {
+			"progress": 0
+		},
+		"cowboy11": {
+			"progress": 0
+		},
+		"cowboy12": {
+			"progress": 0
+		},
+		"cowboy12_1": {
+			"progress": 0
+		},
+		"cowboy13": {
+			"progress": 0
+		},
+		"cowboy14": {
+			"progress": 0
+		},
+		"cowboy15": {
+			"progress": 0
+		},
+		"cowboy16": {
+			"progress": 0
+		},
+		"cowboy17": {
+			"progress": 0
+		},
+		"cowboy18": {
+			"progress": 0
+		},
+		"cowboy18_1": {
+			"progress": 0
+		},
+		"cowboy19": {
+			"progress": 0
+		},
+		"cowboy20": {
+			"progress": 0
+		},
+		"cowboy21": {
+			"progress": 0
+		},
+		"cowboy22": {
+			"progress": 0
+		},
+		"cowboy22_1": {
+			"progress": 0
+		},
+		"cowboy23": {
+			"progress": 0
+		},
+		"cowboy23_1": {
+			"progress": 0
+		},
+		"cowboy24": {
+			"progress": 0
+		},
+		"cowboy24_1": {
+			"progress": 0
+		},
+		"cowboy25": {
+			"progress": 0
+		},
+		"cowboy26": {
+			"progress": 0
+		},
+		"cowboy27": {
+			"progress": 0
+		},
+		"cowboy29": {
+			"progress": 0
+		},
+		"cowboy30": {
+			"progress": 0
+		},
+		"cowboy31": {
+			"progress": 0
+		},
+		"cowboy32": {
+			"progress": 0
+		},
+		"cowboy33": {
+			"progress": 0
+		},
+		"cowboy34": {
+			"progress": 0
+		},
+		"cowboy35": {
+			"progress": 0
+		},
+		"sapfling0": {
+			"progress": 0
+		},
+		"electriccurrant0": {
+			"progress": 0
+		},
+		"cowboy_dangerroom": {
+			"progress": 0
+		},
+		"cowboy_dangerroom2": {
+			"progress": 0
+		},
+		"iceage1": {
+			"progress": 4
+		},
+		"iceage2": {
+			"progress": 4
+		},
+		"iceage3": {
+			"progress": 4
+		},
+		"iceage4": {
+			"progress": 4
+		},
+		"iceage5": {
+			"progress": 1
+		},
+		"iceage6": {
+			"progress": 0
+		},
+		"iceage7": {
+			"progress": 0
+		},
+		"iceage8": {
+			"progress": 0
+		},
+		"iceage9": {
+			"progress": 0
+		},
+		"iceage10": {
+			"progress": 0
+		},
+		"iceage11": {
+			"progress": 0
+		},
+		"iceage12": {
+			"progress": 0
+		},
+		"iceage13": {
+			"progress": 0
+		},
+		"iceage15": {
+			"progress": 0
+		},
+		"iceage16": {
+			"progress": 0
+		},
+		"iceage17": {
+			"progress": 0
+		},
+		"iceage18": {
+			"progress": 0
+		},
+		"iceage19": {
+			"progress": 0
+		},
+		"iceage20": {
+			"progress": 0
+		},
+		"iceage21": {
+			"progress": 0
+		},
+		"iceage22": {
+			"progress": 0
+		},
+		"iceage23": {
+			"progress": 0
+		},
+		"iceage24": {
+			"progress": 0
+		},
+		"iceage25": {
+			"progress": 0
+		},
+		"iceage26": {
+			"progress": 0
+		},
+		"iceage27": {
+			"progress": 0
+		},
+		"appease2_0": {
+			"progress": 0
+		},
+		"iceage28": {
+			"progress": 0
+		},
+		"iceage30": {
+			"progress": 0
+		},
+		"iceage31": {
+			"progress": 0
+		},
+		"iceage32": {
+			"progress": 0
+		},
+		"iceage33": {
+			"progress": 0
+		},
+		"iceage35": {
+			"progress": 0
+		},
+		"iceage36": {
+			"progress": 0
+		},
+		"iceage37": {
+			"progress": 0
+		},
+		"iceage38": {
+			"progress": 0
+		},
+		"iceage39": {
+			"progress": 0
+		},
+		"iceage40": {
+			"progress": 0
+		},
+		"sweetpotato0": {
+			"progress": 0
+		},
+		"iceage_dangerroom": {
+			"progress": 0
+		},
+		"iceage_dangerroom2": {
+			"progress": 0
+		},
+		"dark1": {
+			"progress": 1
+		},
+		"dark2": {
+			"progress": 0
+		},
+		"dark3": {
+			"progress": 0
+		},
+		"dark4": {
+			"progress": 0
+		},
+		"dark5": {
+			"progress": 0
+		},
+		"dark6": {
+			"progress": 0
+		},
+		"dark7": {
+			"progress": 0
+		},
+		"dark9": {
+			"progress": 0
+		},
+		"dark10": {
+			"progress": 0
+		},
+		"plantern0": {
+			"progress": 0
+		},
+		"dark11": {
+			"progress": 0
+		},
+		"dark12": {
+			"progress": 0
+		},
+		"dark13": {
+			"progress": 0
+		},
+		"dark14": {
+			"progress": 0
+		},
+		"dark15": {
+			"progress": 0
+		},
+		"dark16": {
+			"progress": 0
+		},
+		"dark17": {
+			"progress": 0
+		},
+		"dark18_1": {
+			"progress": 0
+		},
+		"dark19": {
+			"progress": 0
+		},
+		"dark20": {
+			"progress": 0
+		},
+		"dark21": {
+			"progress": 0
+		},
+		"dark22": {
+			"progress": 0
+		},
+		"dark23": {
+			"progress": 0
+		},
+		"dark24": {
+			"progress": 0
+		},
+		"dark25": {
+			"progress": 0
+		},
+		"dark26": {
+			"progress": 0
+		},
+		"dark27": {
+			"progress": 0
+		},
+		"dark28": {
+			"progress": 0
+		},
+		"dark29": {
+			"progress": 0
+		},
+		"dark30": {
+			"progress": 0
+		},
+		"iceshroom0": {
+			"progress": 0
+		},
+		"doomshroom0": {
+			"progress": 0
+		},
+		"vamporcini0": {
+			"progress": 0
+		},
+		"dark_dangerroom": {
+			"progress": 0
+		},
+		"dark_dangerroom2": {
+			"progress": 0
+		},
+		"dark_dangerroom_potion": {
+			"progress": 0
+		},
+		"pirate1": {
+			"progress": 1
+		},
+		"pirate2": {
+			"progress": 0
+		},
+		"pirate3": {
+			"progress": 0
+		},
+		"pirate4": {
+			"progress": 0
+		},
+		"pirate5": {
+			"progress": 0
+		},
+		"pirate6": {
+			"progress": 0
+		},
+		"pirate7": {
+			"progress": 0
+		},
+		"pirate8": {
+			"progress": 0
+		},
+		"pirate9": {
+			"progress": 0
+		},
+		"pirate10": {
+			"progress": 0
+		},
+		"pirate11": {
+			"progress": 0
+		},
+		"pirate12": {
+			"progress": 0
+		},
+		"pirate13": {
+			"progress": 0
+		},
+		"pirate14": {
+			"progress": 0
+		},
+		"pirate15": {
+			"progress": 0
+		},
+		"pirate16": {
+			"progress": 0
+		},
+		"pirate17": {
+			"progress": 0
+		},
+		"pirate18": {
+			"progress": 0
+		},
+		"pirate18_1": {
+			"progress": 0
+		},
+		"pirate19": {
+			"progress": 0
+		},
+		"pirate20": {
+			"progress": 0
+		},
+		"pirate20_1": {
+			"progress": 0
+		},
+		"pirate21": {
+			"progress": 0
+		},
+		"pirate22": {
+			"progress": 0
+		},
+		"pirate22_1": {
+			"progress": 0
+		},
+		"pirate23": {
+			"progress": 0
+		},
+		"pirate23_1": {
+			"progress": 0
+		},
+		"pirate24": {
+			"progress": 0
+		},
+		"pirate24_1": {
+			"progress": 0
+		},
+		"pirate25": {
+			"progress": 0
+		},
+		"pirate26": {
+			"progress": 0
+		},
+		"pirate27": {
+			"progress": 0
+		},
+		"pirate28": {
+			"progress": 0
+		},
+		"pirate29": {
+			"progress": 0
+		},
+		"pirate30": {
+			"progress": 0
+		},
+		"pirate31": {
+			"progress": 0
+		},
+		"pirate32": {
+			"progress": 0
+		},
+		"pirate33": {
+			"progress": 0
+		},
+		"buttercup0": {
+			"progress": 0
+		},
+		"pirate34": {
+			"progress": 0
+		},
+		"pirate35": {
+			"progress": 0
+		},
+		"pirate_dangerroom": {
+			"progress": 0
+		},
+		"pirate_dangerroom2": {
+			"progress": 0
+		},
+		"beach1": {
+			"progress": 1
+		},
+		"beach2": {
+			"progress": 0
+		},
+		"beach3": {
+			"progress": 0
+		},
+		"beach4": {
+			"progress": 0
+		},
+		"beach5": {
+			"progress": 0
+		},
+		"beach6": {
+			"progress": 0
+		},
+		"beach7": {
+			"progress": 0
+		},
+		"beach8": {
+			"progress": 0
+		},
+		"beach9": {
+			"progress": 0
+		},
+		"beach10": {
+			"progress": 0
+		},
+		"beach11": {
+			"progress": 0
+		},
+		"beach12": {
+			"progress": 0
+		},
+		"beach13": {
+			"progress": 0
+		},
+		"ghostpepper0": {
+			"progress": 0
+		},
+		"beach15": {
+			"progress": 0
+		},
+		"beach16": {
+			"progress": 0
+		},
+		"beach17": {
+			"progress": 0
+		},
+		"beach18": {
+			"progress": 0
+		},
+		"beach19": {
+			"progress": 0
+		},
+		"beach20": {
+			"progress": 0
+		},
+		"beach21": {
+			"progress": 0
+		},
+		"beach22": {
+			"progress": 0
+		},
+		"beach23": {
+			"progress": 0
+		},
+		"beach24": {
+			"progress": 0
+		},
+		"beach25": {
+			"progress": 0
+		},
+		"beach26": {
+			"progress": 0
+		},
+		"beach27": {
+			"progress": 0
+		},
+		"beach28": {
+			"progress": 0
+		},
+		"beach29": {
+			"progress": 0
+		},
+		"beach30": {
+			"progress": 0
+		},
+		"beach32": {
+			"progress": 0
+		},
+		"parsnip0": {
+			"progress": 0
+		},
+		"beach33": {
+			"progress": 0
+		},
+		"beach34": {
+			"progress": 0
+		},
+		"beach36": {
+			"progress": 0
+		},
+		"beach37": {
+			"progress": 0
+		},
+		"beach38": {
+			"progress": 0
+		},
+		"beach39": {
+			"progress": 0
+		},
+		"beach40": {
+			"progress": 0
+		},
+		"icebloom0": {
+			"progress": 0
+		},
+		"beach41": {
+			"progress": 0
+		},
+		"beach42": {
+			"progress": 0
+		},
+		"beach_dangerroom": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_egypt": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_pirate": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_cowboy": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_future": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_dark": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_beach": {
+			"progress": 0
+		},
+		"beach_dangerroom_minigame_iceage": {
+			"progress": 0
+		},
+		"beach_dangerroom2": {
+			"progress": 0
+		},
+		"lostcity1": {
+			"progress": 1
+		},
+		"lostcity2": {
+			"progress": 0
+		},
+		"lostcity3": {
+			"progress": 0
+		},
+		"lostcity4": {
+			"progress": 0
+		},
+		"lostcity5": {
+			"progress": 0
+		},
+		"lostcity6": {
+			"progress": 0
+		},
+		"lostcity7": {
+			"progress": 0
+		},
+		"lostcity8": {
+			"progress": 0
+		},
+		"lostcity9": {
+			"progress": 0
+		},
+		"lostcity10": {
+			"progress": 0
+		},
+		"lostcity11": {
+			"progress": 0
+		},
+		"lostcity12": {
+			"progress": 0
+		},
+		"lostcity13": {
+			"progress": 0
+		},
+		"lostcity15": {
+			"progress": 0
+		},
+		"lostcity16": {
+			"progress": 0
+		},
+		"lostcity17": {
+			"progress": 0
+		},
+		"lostcity18": {
+			"progress": 0
+		},
+		"lostcity19": {
+			"progress": 0
+		},
+		"lostcity20": {
+			"progress": 0
+		},
+		"lostcity21": {
+			"progress": 0
+		},
+		"lostcity22": {
+			"progress": 0
+		},
+		"lostcity23": {
+			"progress": 0
+		},
+		"lostcity24": {
+			"progress": 0
+		},
+		"lostcity25": {
+			"progress": 0
+		},
+		"lostcity26": {
+			"progress": 0
+		},
+		"lostcity27": {
+			"progress": 0
+		},
+		"lostcity28": {
+			"progress": 0
+		},
+		"lostcity29": {
+			"progress": 0
+		},
+		"lostcity30": {
+			"progress": 0
+		},
+		"lostcity32": {
+			"progress": 0
+		},
+		"lostcity33": {
+			"progress": 0
+		},
+		"lostcity34": {
+			"progress": 0
+		},
+		"lostcity35": {
+			"progress": 0
+		},
+		"lostcity36": {
+			"progress": 0
+		},
+		"lostcity38": {
+			"progress": 0
+		},
+		"lostcity39": {
+			"progress": 0
+		},
+		"lostcity40": {
+			"progress": 0
+		},
+		"lostcity41": {
+			"progress": 0
+		},
+		"lostcity42": {
+			"progress": 0
+		},
+		"kongfu1": {
+			"progress": 4
+		},
+		"kongfu2": {
+			"progress": 4
+		},
+		"kongfu3": {
+			"progress": 4
+		},
+		"kongfu4": {
+			"progress": 4
+		},
+		"kongfu5": {
+			"progress": 4
+		},
+		"kongfu6": {
+			"progress": 4
+		},
+		"kongfu7": {
+			"progress": 1
+		},
+		"kongfu8": {
+			"progress": 0
+		},
+		"kongfu9": {
+			"progress": 0
+		},
+		"kongfu10": {
+			"progress": 0
+		},
+		"kongfu11": {
+			"progress": 0
+		},
+		"kongfu12": {
+			"progress": 0
+		},
+		"kongfu13": {
+			"progress": 0
+		},
+		"kongfu14": {
+			"progress": 0
+		},
+		"kongfu15": {
+			"progress": 0
+		},
+		"kongfu16": {
+			"progress": 0
+		},
+		"kongfu17": {
+			"progress": 0
+		},
+		"kongfu18": {
+			"progress": 0
+		},
+		"kongfu19": {
+			"progress": 0
+		},
+		"kongfu20": {
+			"progress": 0
+		},
+		"kongfu21": {
+			"progress": 0
+		},
+		"kongfu23": {
+			"progress": 0
+		},
+		"kongfu24": {
+			"progress": 0
+		},
+		"kongfu25": {
+			"progress": 0
+		},
+		"kongfu26": {
+			"progress": 0
+		},
+		"kongfu27": {
+			"progress": 0
+		},
+		"kongfu28": {
+			"progress": 0
+		},
+		"kongfu29": {
+			"progress": 0
+		},
+		"kongfu30": {
+			"progress": 0
+		},
+		"kongfu31": {
+			"progress": 0
+		},
+		"kongfu32": {
+			"progress": 0
+		},
+		"kongfu33": {
+			"progress": 0
+		},
+		"kongfu34": {
+			"progress": 0
+		},
+		"kongfu35": {
+			"progress": 0
+		},
+		"kongfu36": {
+			"progress": 0
+		},
+		"kongfu37": {
+			"progress": 0
+		},
+		"kongfu39": {
+			"progress": 0
+		},
+		"kongfu40": {
+			"progress": 0
+		},
+		"kongfu41": {
+			"progress": 0
+		},
+		"kongfu42": {
+			"progress": 0
+		},
+		"kongfu43": {
+			"progress": 0
+		},
+		"kongfu44": {
+			"progress": 0
+		},
+		"kongfu45": {
+			"progress": 0
+		},
+		"kongfu46": {
+			"progress": 0
+		},
+		"kongfu47": {
+			"progress": 0
+		},
+		"atombomb0": {
+			"progress": 0
+		},
+		"kongfu_dangerroom": {
+			"progress": 0
+		},
+		"kongfu_dangerroom2": {
+			"progress": 0
+		},
+		"kongfu_dangerroom3": {
+			"progress": 0
+		},
+		"eighties1": {
+			"progress": 1
+		},
+		"eighties2": {
+			"progress": 0
+		},
+		"eighties3": {
+			"progress": 0
+		},
+		"eighties4": {
+			"progress": 0
+		},
+		"eighties5": {
+			"progress": 0
+		},
+		"eighties6": {
+			"progress": 0
+		},
+		"eighties7": {
+			"progress": 0
+		},
+		"eighties8": {
+			"progress": 0
+		},
+		"eighties9": {
+			"progress": 0
+		},
+		"eighties10": {
+			"progress": 0
+		},
+		"eighties11": {
+			"progress": 0
+		},
+		"eighties12": {
+			"progress": 0
+		},
+		"eighties13": {
+			"progress": 0
+		},
+		"eighties15": {
+			"progress": 0
+		},
+		"eighties16": {
+			"progress": 0
+		},
+		"eighties17": {
+			"progress": 0
+		},
+		"eighties18": {
+			"progress": 0
+		},
+		"eighties19": {
+			"progress": 0
+		},
+		"eighties20": {
+			"progress": 0
+		},
+		"eighties21": {
+			"progress": 0
+		},
+		"eighties22": {
+			"progress": 0
+		},
+		"eighties23": {
+			"progress": 0
+		},
+		"eighties24": {
+			"progress": 0
+		},
+		"eighties25": {
+			"progress": 0
+		},
+		"eighties26": {
+			"progress": 0
+		},
+		"eighties27": {
+			"progress": 0
+		},
+		"eighties28": {
+			"progress": 0
+		},
+		"eighties29": {
+			"progress": 0
+		},
+		"eighties30": {
+			"progress": 0
+		},
+		"eighties32": {
+			"progress": 0
+		},
+		"strawburst0": {
+			"progress": 0
+		},
+		"bloominghearts0": {
+			"progress": 0
+		},
+		"eighties_dangerroom": {
+			"progress": 0
+		},
+		"dino1": {
+			"progress": 1
+		},
+		"dino2": {
+			"progress": 0
+		},
+		"dino4": {
+			"progress": 0
+		},
+		"dino5": {
+			"progress": 0
+		},
+		"dino6": {
+			"progress": 0
+		},
+		"dino7": {
+			"progress": 0
+		},
+		"dino8": {
+			"progress": 0
+		},
+		"dino9": {
+			"progress": 0
+		},
+		"dino10": {
+			"progress": 0
+		},
+		"dino11": {
+			"progress": 0
+		},
+		"dino12": {
+			"progress": 0
+		},
+		"dino13": {
+			"progress": 0
+		},
+		"dino14": {
+			"progress": 0
+		},
+		"dino15": {
+			"progress": 0
+		},
+		"dino16": {
+			"progress": 0
+		},
+		"dino17": {
+			"progress": 0
+		},
+		"dino18": {
+			"progress": 0
+		},
+		"dino20": {
+			"progress": 0
+		},
+		"dino21": {
+			"progress": 0
+		},
+		"dino22": {
+			"progress": 0
+		},
+		"dino23": {
+			"progress": 0
+		},
+		"dino24": {
+			"progress": 0
+		},
+		"dino25": {
+			"progress": 0
+		},
+		"dino26": {
+			"progress": 0
+		},
+		"dino27": {
+			"progress": 0
+		},
+		"dino28": {
+			"progress": 0
+		},
+		"dino29": {
+			"progress": 0
+		},
+		"dino30": {
+			"progress": 0
+		},
+		"dino31": {
+			"progress": 0
+		},
+		"dino32": {
+			"progress": 0
+		},
+		"dino33": {
+			"progress": 0
+		},
+		"dino34": {
+			"progress": 0
+		},
+		"dino35": {
+			"progress": 0
+		},
+		"dino36": {
+			"progress": 0
+		},
+		"dino37": {
+			"progress": 0
+		},
+		"dino38": {
+			"progress": 0
+		},
+		"dino40": {
+			"progress": 0
+		},
+		"dino41": {
+			"progress": 0
+		},
+		"dino42": {
+			"progress": 0
+		},
+		"meteorflower0": {
+			"progress": 0
+		},
+		"dino_dangerroom": {
+			"progress": 0
+		}
+	},
+	"zengarden": {
+		"sprout": 0,
+		"plantsInMain": [
+			{
+				"ID": 0,
+				"inZen": 0,
+				"pos": 0,
+				"grownTime": 21625542,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7229.436215163399,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 2,
+				"inZen": 0,
+				"pos": 8,
+				"grownTime": 21654759,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8283.104893941934,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 13,
+				"inZen": 0,
+				"pos": 16,
+				"grownTime": 21653909,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9666.819529398777,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 5,
+				"inZen": 0,
+				"pos": 24,
+				"grownTime": 21653676,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7263.761170237592,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 98,
+				"inZen": 0,
+				"pos": 32,
+				"grownTime": 21657633,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9836.224639062408,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 5,
+				"inZen": 0,
+				"pos": 40,
+				"grownTime": 21657326,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9001.066102036311,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 33,
+				"grownTime": 21658026,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8889.098763701262,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 3,
+				"inZen": 0,
+				"pos": 25,
+				"grownTime": 21658909,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7183.798416364231,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 171,
+				"inZen": 0,
+				"pos": 17,
+				"grownTime": 21647526,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8134.490489402849,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 50,
+				"inZen": 0,
+				"pos": 9,
+				"grownTime": 21637192,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7207.674561810638,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 0,
+				"inZen": 0,
+				"pos": 1,
+				"grownTime": 21637009,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7026.972440958595,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 2,
+				"grownTime": 21646459,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8375.86064792978,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 10,
+				"grownTime": 21646743,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9985.80784856727,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 4,
+				"inZen": 0,
+				"pos": 18,
+				"grownTime": 21653276,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7886.343742134686,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 26,
+				"grownTime": 21656342,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9700.642300515958,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 52,
+				"inZen": 0,
+				"pos": 34,
+				"grownTime": 21655126,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7762.476438992884,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 6,
+				"inZen": 0,
+				"pos": 42,
+				"grownTime": 21607108,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7338.544309731128,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 83,
+				"inZen": 0,
+				"pos": 43,
+				"grownTime": 21650326,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9956.714770357929,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 171,
+				"inZen": 0,
+				"pos": 35,
+				"grownTime": 21656688,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7810.536842167478,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 50,
+				"inZen": 0,
+				"pos": 27,
+				"grownTime": 21635709,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9926.533788691262,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 52,
+				"inZen": 0,
+				"pos": 19,
+				"grownTime": 21635926,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7944.251596248257,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 3,
+				"inZen": 0,
+				"pos": 11,
+				"grownTime": 21628992,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7981.783148704948,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 83,
+				"inZen": 0,
+				"pos": 3,
+				"grownTime": 21636292,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7600.871991085105,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 172,
+				"inZen": 0,
+				"pos": 4,
+				"grownTime": 21628725,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9360.934563056575,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 83,
+				"inZen": 0,
+				"pos": 12,
+				"grownTime": 21629275,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8769.498649583853,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 98,
+				"inZen": 0,
+				"pos": 20,
+				"grownTime": 21644742,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8256.854020302128,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 0,
+				"inZen": 0,
+				"pos": 28,
+				"grownTime": 21644592,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9159.707728392055,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 36,
+				"grownTime": 21651776,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9688.019165893607,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 3,
+				"inZen": 0,
+				"pos": 44,
+				"grownTime": 21650676,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8868.444543841575,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 98,
+				"inZen": 0,
+				"pos": 45,
+				"grownTime": 21650976,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9133.867543697754,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 6,
+				"inZen": 0,
+				"pos": 29,
+				"grownTime": 21645309,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8363.344727293725,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 21,
+				"grownTime": 21645442,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7582.40673829847,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 12,
+				"inZen": 0,
+				"pos": 5,
+				"grownTime": 21629609,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8793.06959171829,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 98,
+				"inZen": 0,
+				"pos": 13,
+				"grownTime": 21628526,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7960.744504654313,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 2,
+				"inZen": 0,
+				"pos": 38,
+				"grownTime": 21643392,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8930.862057249398,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 1,
+				"inZen": 0,
+				"pos": 22,
+				"grownTime": 21645042,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8624.601013405587,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 165,
+				"inZen": 0,
+				"pos": 14,
+				"grownTime": 21628309,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8327.155037064344,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 171,
+				"inZen": 0,
+				"pos": 6,
+				"grownTime": 21605092,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8388.928516614844,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 165,
+				"inZen": 0,
+				"pos": 7,
+				"grownTime": 21605292,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7264.24782866991,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 0,
+				"inZen": 0,
+				"pos": 15,
+				"grownTime": 21628059,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7208.05491969537,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 172,
+				"inZen": 0,
+				"pos": 23,
+				"grownTime": 21626292,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8856.617919253913,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 50,
+				"inZen": 0,
+				"pos": 30,
+				"grownTime": 21644392,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9312.575638613353,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 1,
+				"inZen": 0,
+				"pos": 37,
+				"grownTime": 21651307,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7214.261493019283,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 98,
+				"inZen": 0,
+				"pos": 46,
+				"grownTime": 21643226,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 9313.857250378835,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 1,
+				"inZen": 0,
+				"pos": 39,
+				"grownTime": 21626975,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8368.89855655671,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 0,
+				"inZen": 0,
+				"pos": 47,
+				"grownTime": 21627209,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 7064.3467785829425,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 171,
+				"inZen": 0,
+				"pos": 31,
+				"grownTime": 0,
+				"oldTime": 1768003591598,
+				"stuck": true,
+				"waterCD": 0,
+				"waterLeftTime": -1,
+				"requirement": 1
+			},
+			{
+				"ID": 2,
+				"inZen": 0,
+				"pos": 41,
+				"grownTime": 21657059,
+				"oldTime": 1768003591598,
+				"stuck": false,
+				"waterCD": 8040.658507013342,
+				"waterLeftTime": -1,
+				"requirement": 1
+			}
+		],
+		"plantsInMushroom": [],
+		"plantsInBeach": [],
+		"plantInCart": null
+	},
+	"cardDecks": [],
+	"memoryPlantChoose": [
+		"sunflower",
+		"iceweed",
+		"snowpea",
+		"snowdrop",
+		"pvine",
+		"pyrevine",
+		"firegourd"
+	],
+	"difficulty": 3,
+	"worldProps": {
+		"0": {
+			"unlocked": false,
+			"viewed": false,
+			"wmx": 0,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"1": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -6863.492967771751,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"2": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1176.2726866723672,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"3": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1683.5151215794644,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"4": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1775.1372690877552,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"5": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -533.8708753158728,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"6": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -782.2189922742167,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"7": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -2098.1728964032523,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"8": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1594.6282103467433,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"9": {
+			"unlocked": false,
+			"viewed": true,
+			"wmx": -12914.95,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"10": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1088.0873048863168,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"11": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -3554.0173935435864,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"12": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -1779.0919010083248,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"13": {
+			"unlocked": true,
+			"viewed": true,
+			"wmx": -3624.619005580883,
+			"endlessProps": {
+				"level": 1,
+				"obtainedPlants": [],
+				"plantfood": 0,
+				"mower": [
+					true,
+					true,
+					true,
+					true,
+					true
+				],
+				"initialPlants": [],
+				"plantChosen": false,
+				"plantsToChoose": null
+			},
+			"endlessMiniGameProps": {
+				"level": 1
+			}
+		},
+		"currentWM": 0,
+		"worldChooserPos": 8
+	},
+	"egyptWMX": 0,
+	"pirateWMX": 0,
+	"cowboyWMX": 0,
+	"futureWMX": 0,
+	"darkWMX": 0,
+	"beachWMX": 0,
+	"iceageWMX": 0,
+	"lostcityWMX": 0,
+	"epicWMX": 0
+}
